@@ -8,7 +8,6 @@
 - Built so far: React frontend on mock data, and a PostgreSQL layer with a read-only query role
 - Next: authentication, SQL validation and a LangGraph + Gemini agent
 
-**[AI-Integrated E-commerce Application](https://github.com/MohitNaskar/E-Commerce_AI-ML)**: an online store with AI features.
 
 **[Movie Recommender](https://github.com/MohitNaskar/movie_recommender)**: recommends movies based on what you like.
 
